@@ -81,7 +81,7 @@ if(finePointer&&!reducedMotion){
   });
 }
 
-const whatsappNumber="5511999999999";
+const whatsappNumber="5511933587733";
 const message=encodeURIComponent("Olá! Conheci a SELV e gostaria de conversar sobre um projeto digital.");
 const whatsapp=document.getElementById("whatsapp-link");
 if(whatsapp)whatsapp.href=`https://wa.me/${whatsappNumber}?text=${message}`;
