@@ -82,6 +82,6 @@ if(finePointer&&!reducedMotion){
 }
 
 const whatsappNumber="5511933587733";
-const message=encodeURIComponent("Olá! Conheci a SELV e gostaria de conversar sobre um projeto digital.");
+const message=encodeURIComponent("Olá! Conheci a SELV pelo portfólio e gostaria de pedir um orçamento para um projeto digital.");
 const whatsapp=document.getElementById("whatsapp-link");
 if(whatsapp)whatsapp.href=`https://wa.me/${whatsappNumber}?text=${message}`;

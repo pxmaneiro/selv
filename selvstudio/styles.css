@@ -8,3 +8,6 @@
 
 .project-description{max-width:260px;margin:10px 0 0;color:var(--muted);font-size:12px;line-height:1.55}.project-info>div{min-width:0}.project-info>b{flex:0 0 auto;margin-left:16px}
 @media(max-width:760px){.project-description{max-width:290px;font-size:11px;line-height:1.6;margin-top:8px}}
+
+.hero-cta{display:inline-flex;align-items:center;gap:18px;padding:14px 16px;border:1px solid var(--olive);color:var(--sand);font:10px var(--mono);letter-spacing:.1em;transition:background .3s,color .3s,border-color .3s}.hero-cta span{font:17px var(--body)}.hero-cta:hover{background:var(--sand);border-color:var(--sand);color:var(--bg)}
+@media(max-width:760px){.hero-cta{padding:12px 13px;font-size:8px;gap:9px}.hero-cta span{font-size:15px}.hero-foot{flex-wrap:wrap}.hero-foot .scroll-cue{order:2}.hero-foot .hero-count{order:3}}
